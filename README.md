@@ -2,6 +2,8 @@
 
 Right now I am building [**Kleidos**](https://kleidos.dev/), a hardware password manager for nine ESP32 boards: your passwords stay encrypted on a small device you carry, and it types them over Bluetooth only after you unlock it on the device itself. In development, not released yet.
 
+I also contribute upstream, mainly to [GitLab](https://gitlab.com/jmrp): **370+ merged merge requests** in gitlab-org projects, including 100+ on fine-grained token authorization for the GraphQL and REST APIs. GitLab named me [Notable Contributor of release 19.6](https://docs.gitlab.com/releases/19/gitlab-19-6-released/), and I took first place in the [October 2026 Community Hackathon](https://forum.gitlab.com/t/announcing-the-october-2026-community-hackathon-results/136156). Contributor profile: [contributors.gitlab.com/users/jmrp](https://contributors.gitlab.com/users/jmrp).
+
 <div align="center">
   <img src="generated/tech-stack-dark.svg#gh-dark-mode-only" alt="Tech Stack" width="100%"/>
   <img src="generated/tech-stack-light.svg#gh-light-mode-only" alt="Tech Stack" width="100%"/>
