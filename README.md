@@ -10,24 +10,24 @@ I also contribute upstream, mainly to [GitLab](https://gitlab.com/jmrp): **370+ 
 </div>
 
 <!-- BLOG-POSTS:START -->
-<a href="https://jmrp.io/blog/013-gitlab-mcp-server-api-lessons/">
+<a href="https://jmrp.io/blog/017-pbkdf2-esp32-s3-sha-engine/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="generated/blog-1-dark.svg"/>
-    <img src="generated/blog-1-light.svg" width="100%" alt="What building a GitLab MCP server taught me about GitLab's API"/>
+    <img src="generated/blog-1-light.svg" width="100%" alt="PBKDF2 on the ESP32-S3 SHA engine: what does an iteration cost?"/>
   </picture>
 </a>
 
-<a href="https://jmrp.io/blog/014-gitlab-fine-grained-tokens-per-action/">
+<a href="https://jmrp.io/blog/016-esp32-authenticated-ota-no-downgrade/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="generated/blog-2-dark.svg"/>
-    <img src="generated/blog-2-light.svg" width="100%" alt="GitLab fine-grained personal access tokens, one action at a time"/>
+    <img src="generated/blog-2-light.svg" width="100%" alt="Authenticated OTA on ESP32: which check can still say no?"/>
   </picture>
 </a>
 
-<a href="https://jmrp.io/blog/012-device-bound-key-derivation/">
+<a href="https://jmrp.io/blog/015-esp32-secure-boot-flash-encryption/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="generated/blog-3-dark.svg"/>
-    <img src="generated/blog-3-light.svg" width="100%" alt="Your 4-Digit PIN Is Fine: Device-Bound Keys on ESP32-S3"/>
+    <img src="generated/blog-3-light.svg" width="100%" alt="Secure boot on ESP32-S3: which eFuses burn, and in what order?"/>
   </picture>
 </a>
 <!-- BLOG-POSTS:END -->
